@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Gestión de calidad" id="q1">
+    <mxGraphModel dx="1084" dy="555" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="580" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;fontSize=30;fontColor=#4472C4;align=left;verticalAlign=middle;" value="Proceso de gestión de calidad paso a paso" vertex="1">
+          <mxGeometry height="50" width="800" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;1. Planificar la calidad&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Project Manager · semana 1&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;2. Diseñar los casos de prueba&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Responsable de calidad · semana 2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="410" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;3. Desarrollar el módulo&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Desarrollador · semanas 3 a 7&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="780" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;4. Revisión de código y análisis estático&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Revisor · en cada pull request&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="780" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;5. Pruebas unitarias y de integración&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Desarrollador · al terminar cada módulo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="410" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#C00000;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;6. Registrar y corregir defectos&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Desarrollador · cuando una prueba falla&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="b7" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#B36B00;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;7. Pruebas del sistema completo&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Humo, regresión y estrés · semana 8&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="b8" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#B36B00;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;8. Pruebas de aceptación&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Dueños del negocio · semana 8&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="410" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="b9" parent="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#2E7D32;strokeColor=none;fontColor=#FFFFFF;fontSize=14;spacing=8;" value="&lt;b&gt;9. Reporte oficial y despliegue&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Project Manager · semana 9&lt;/font&gt;" vertex="1">
+          <mxGeometry height="104" width="306" x="780" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="b1" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="b2" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="b3" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="b4" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="b5" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="b6" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="b7" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="b8" style="endArrow=classic;html=1;strokeColor=#595959;strokeWidth=2;endSize=6;" target="b9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
